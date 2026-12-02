@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This project is now [Visimer](https://github.com/inkeep/visimer).** This repository is archived and no longer updated.
+> Install the maintained packages instead: `npm i @visimer/core @visimer/dom mermaid` (or `@visimer/react`, `@visimer/codemirror`, `@visimer/monaco`).
+> Docs and live playground: [visimer.com](https://www.visimer.com/).
+
 <div align="center">
 
 # mermaid-wysiwyg
